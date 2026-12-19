@@ -1,0 +1,90 @@
+﻿protein	locus	component	profile	name	start	end	hmm_start	hmm_end	hmm_length	score	ga	evalue	significance	product
+WP_034749202.1	F3B38_RS05135		PF00004.37	AAA	66	187	2	128	131	75.9	21.2	1.2e-23	1	Holliday junction branch migration DNA helicase RuvB
+WP_034751575.1	F3B38_RS08585		PF02861.27	Clp_N	4	128	4	126	126	93.3	26.0	4.2e-29	1	ATP-dependent Clp protease ATP-binding subunit ClpA
+WP_034751575.1	F3B38_RS08585		PF00004.37	AAA	214	345	2	124	131	48.7	21.2	3.2e-15	1	ATP-dependent Clp protease ATP-binding subunit ClpA
+WP_034751575.1	F3B38_RS08585		PF17871.9	AAA_lid_9	353	454	1	99	104	93.4	22.8	2.2e-29	1	ATP-dependent Clp protease ATP-binding subunit ClpA
+WP_034751575.1	F3B38_RS08585		PF07724.22	AAA_2	489	649	1	165	166	204.5	27.0	3.4e-63	1	ATP-dependent Clp protease ATP-binding subunit ClpA
+WP_034751575.1	F3B38_RS08585		PF10431.17	ClpB_D2-small	656	736	1	81	81	79.3	21.9	5.3e-25	1	ATP-dependent Clp protease ATP-binding subunit ClpA
+WP_034779593.1	F3B38_RS21300	TssD	PF05638.20	T6SS_HCP	6	138	1	129	129	138.4	23.5	4.9e-43	1	Hcp family type VI secretion system effector
+WP_034779601.1	F3B38_RS21325	TssK	PF05936.19	T6SS_VasE	19	454	1	429	429	424.7	23.4	1.2e-129	1	type VI secretion system baseplate subunit TssK
+WP_034780284.1	F3B38_RS25700		PF00004.37	AAA	38	188	1	129	131	49.6	21.2	1.6e-15	1	AAA family ATPase
+WP_034781304.1	F3B38_RS00005		PF00004.37	AAA	166	285	2	125	131	21.3	21.2	9e-07	1	chromosomal replication initiator protein DnaA
+WP_034786027.1	F3B38_RS12360		PF00004.37	AAA	193	325	1	130	131	159.2	21.2	2.2e-49	1	ATP-dependent zinc metalloprotease FtsH
+WP_034787303.1	F3B38_RS14830		PF07724.22	AAA_2	113	310	3	166	166	123.8	27.0	2.1e-38	1	ATP-dependent Clp protease ATP-binding subunit ClpX
+WP_034787303.1	F3B38_RS14830		PF10431.17	ClpB_D2-small	316	393	1	74	81	44.9	21.9	2.9e-14	1	ATP-dependent Clp protease ATP-binding subunit ClpX
+WP_034787304.1	F3B38_RS14835		PF00004.37	AAA	352	490	1	128	131	75.0	21.2	2.2e-23	1	endopeptidase La
+WP_034788054.1	F3B38_RS13750	PAAR	PF05488.20	PAAR_motif	8	80	1	70	70	86.5	27.0	2.9e-27	1	PAAR domain-containing protein
+WP_070255715.1	F3B38_RS21310	TssB	PF05591.19	T6SS_VipA	12	162	2	152	155	199.0	24.0	1.2e-61	1	type VI secretion system contractile sheath small subunit
+WP_070256530.1	F3B38_RS13735		PF09867.16	T6S-TagF	10	126	1	117	135	86.9	27.0	3.4e-27	1	type VI secretion system-associated protein TagF
+WP_070282122.1	F3B38_RS21330	TssL	PF09850.16	DotU	32	230	2	203	204	180.8	27.0	7.5e-56	1	type IVB secretion system protein IcmH/DotU
+WP_099394579.1	F3B38_RS13740	TssM	PF14331.13	IcmF-related_N	185	442	2	258	259	287.0	25.0	3.8e-88	1	type VI secretion system membrane subunit TssM
+WP_099394579.1	F3B38_RS13740	TssM	PF21070.4	IcmF_helical	1030	1116	1	87	106	30.3	24.1	1.1e-09	1	type VI secretion system membrane subunit TssM
+WP_099394579.1	F3B38_RS13740	TssM	PF06744.20	IcmF_C	1144	1246	1	104	106	72.4	26.7	9.4e-23	1	type VI secretion system membrane subunit TssM
+WP_099395595.1	F3B38_RS02545		PF00004.37	AAA	52	97	1	45	131	27.8	21.2	9.1e-09	1	ATP-dependent protease ATPase subunit HslU
+WP_099395595.1	F3B38_RS02545		PF07724.22	AAA_2	191	333	9	166	166	100.1	27.0	4.2e-31	1	ATP-dependent protease ATPase subunit HslU
+WP_151092744.1	F3B38_RS05860		PF00004.37	AAA	88	188	1	115	131	22.2	21.2	4.6e-07	1	ATP-binding protein
+WP_151092778.1	F3B38_RS05985		PF00004.37	AAA	212	344	1	123	131	27.3	21.2	1.3e-08	1	RNA repair transcriptional activator RtcR
+WP_151092992.1	F3B38_RS07010	TssI	PF04717.20	Phage_base_V	477	536	31	75	75	35.5	23.8	3e-11	1	type VI secretion system Vgr family protein
+WP_151092992.1	F3B38_RS07010	TssI	PF13296.13	Needle_VgrG2_N	563	670	1	108	108	112.2	22.4	3.8e-35	1	type VI secretion system Vgr family protein
+WP_151092992.1	F3B38_RS07010	TssI	PF10106.16	Needle_VgrG2_M	706	847	9	151	151	114.1	33.1	1.6e-35	1	type VI secretion system Vgr family protein
+WP_151092994.1	F3B38_RS07015		PF24322.4	Tle3	34	361	1	322	322	332.8	27.0	8.1e-102	1	T6SS effector phospholipase Tle3 domain-containing protein
+WP_151092996.1	F3B38_RS07020		PF11394.15	Tla3_N	53	219	1	164	165	181.1	28.7	4.3e-56	1	type VI lipase adapter Tla3 domain-containing protein
+WP_151092996.1	F3B38_RS07020		PF20995.6	Tla3_C	355	494	2	135	135	147.2	28.0	8.6e-46	1	type VI lipase adapter Tla3 domain-containing protein
+WP_151092998.1	F3B38_RS07025	PAAR	PF05488.20	PAAR_motif	7	79	1	69	70	79.7	27.0	4e-25	1	PAAR domain-containing protein
+WP_151093012.1	F3B38_RS07060	TssG	PF06996.18	T6SS_TssG	20	327	2	304	304	225.8	24.6	2.2e-69	1	type VI secretion system baseplate subunit TssG
+WP_151093014.1	F3B38_RS07065	TssF	PF05947.19	T6SS_TssF	2	616	3	608	610	549.5	25.0	3.3e-167	1	type VI secretion system baseplate subunit TssF
+WP_151093149.1	F3B38_RS07800		PF00004.37	AAA	31	156	2	92	131	21.8	21.2	6.3e-07	1	ATPase domain-containing protein
+WP_151093346.1	F3B38_RS08700		PF00004.37	AAA	123	195	1	69	131	22.6	21.2	3.5e-07	1	ATP-binding protein
+WP_151093520.1	F3B38_RS09480		PF00004.37	AAA	42	175	2	123	131	42.4	21.2	2.8e-13	1	DNA polymerase III subunit gamma/tau
+WP_151093734.1	F3B38_RS10425		PF00004.37	AAA	50	159	1	127	131	58.8	21.2	2.4e-18	1	replication-associated recombination protein A
+WP_151093912.1	F3B38_RS11180		PF02861.27	Clp_N	5	127	1	124	126	120.3	26.0	1.9e-37	1	ATP-dependent chaperone ClpB
+WP_151093912.1	F3B38_RS11180		PF00004.37	AAA	203	319	2	111	131	44.7	21.2	5.4e-14	1	ATP-dependent chaperone ClpB
+WP_151093912.1	F3B38_RS11180		PF17871.9	AAA_lid_9	343	440	2	99	104	114.7	22.8	5.2e-36	1	ATP-dependent chaperone ClpB
+WP_151093912.1	F3B38_RS11180		PF07724.22	AAA_2	600	763	1	166	166	232.1	27.0	1e-71	1	ATP-dependent chaperone ClpB
+WP_151093912.1	F3B38_RS11180		PF10431.17	ClpB_D2-small	769	849	1	81	81	95.4	21.9	4.9e-30	1	ATP-dependent chaperone ClpB
+WP_151094746.1	F3B38_RS13685		PF07724.22	AAA_2	172	269	6	104	166	32.8	27.0	1.9e-10	1	sigma 54-interacting transcriptional regulator
+WP_151094758.1	F3B38_RS13720		PF09994.16	T6SS_Tle1-like_cat	245	352	170	282	285	47.9	27.0	3.5e-15	1	phospholipase effector Tle1 domain-containing protein
+WP_151094760.1	F3B38_RS13725	TssA	PF06812.19	ImpA_N	9	131	2	117	118	104.2	26.9	1.3e-32	1	type VI secretion system protein TssA
+WP_151094768.1	F3B38_RS13765	TssI	PF04717.20	Phage_base_V	473	535	13	75	75	58.5	23.8	2e-18	1	type VI secretion system Vgr family protein
+WP_151094768.1	F3B38_RS13765	TssI	PF13296.13	Needle_VgrG2_N	614	719	6	108	108	106.9	22.4	1.7e-33	1	type VI secretion system Vgr family protein
+WP_151094768.1	F3B38_RS13765	TssI	PF10106.16	Needle_VgrG2_M	780	935	3	150	151	136.4	33.1	2.1e-42	1	type VI secretion system Vgr family protein
+WP_151094768.1	F3B38_RS13765	TssI	PF46050.1	VgrG4b_C	960	1066	1	106	143	109.1	27.0	4.8e-34	1	type VI secretion system Vgr family protein
+WP_151094778.1	F3B38_RS13795		PF50529.1	T6SS_ExIF	20	232	2	216	222	55.3	27.0	2.1e-17	1	hypothetical protein
+WP_151094780.1	F3B38_RS13800		PF50529.1	T6SS_ExIF	9	218	1	222	222	92.2	27.0	1.1e-28	1	putative type VI secretion system effector
+WP_151094806.1	F3B38_RS13910	TssD	PF05638.20	T6SS_HCP	43	159	20	129	129	62.5	23.5	1.5e-19	1	Hcp family type VI secretion system effector
+WP_151095900.1	F3B38_RS17350	PAAR	PF05488.20	PAAR_motif	9	80	2	70	70	78.3	27.0	1.1e-24	1	PAAR domain-containing protein
+WP_151096066.1	F3B38_RS17740		PF11876.15	TsiV	2	58	165	222	271	44.8	25.0	3e-14	1	type VI immunity family protein
+WP_151096344.1	F3B38_RS19375	TssF	PF05947.19	T6SS_TssF	2	597	3	609	610	531.3	25.0	1e-161	1	type VI secretion system baseplate subunit TssF
+WP_151096345.1	F3B38_RS19380	TssG	PF06996.18	T6SS_TssG	19	322	1	303	304	239.2	24.6	1.9e-73	1	type VI secretion system baseplate subunit TssG
+WP_151096346.1	F3B38_RS19390	TssI	PF04717.20	Phage_base_V	419	487	11	75	75	52.5	23.8	1.5e-16	1	type VI secretion system Vgr family protein
+WP_151096346.1	F3B38_RS19390	TssI	PF13296.13	Needle_VgrG2_N	510	616	2	108	108	101.5	22.4	7.7e-32	1	type VI secretion system Vgr family protein
+WP_151096346.1	F3B38_RS19390	TssI	PF10106.16	Needle_VgrG2_M	646	776	3	134	151	132.6	33.1	3.1e-41	1	type VI secretion system Vgr family protein
+WP_151096346.1	F3B38_RS19390	TssI	PF33176.1	VgrG2a_C	807	860	1	55	56	39.1	33.0	1.2e-12	1	type VI secretion system Vgr family protein
+WP_151096533.1	F3B38_RS21285	TssA	PF06812.19	ImpA_N	8	130	1	117	118	121.3	26.9	6.8e-38	1	type VI secretion system protein TssA
+WP_151096534.1	F3B38_RS21290	TssH	PF02861.27	Clp_N	11	126	1	116	126	37.0	26.0	1.1e-11	1	type VI secretion system ATPase TssH
+WP_151096534.1	F3B38_RS21290	TssH	PF00004.37	AAA	228	340	2	109	131	37.3	21.2	1.1e-11	1	type VI secretion system ATPase TssH
+WP_151096534.1	F3B38_RS21290	TssH	PF17871.9	AAA_lid_9	367	460	1	94	104	92.7	22.8	3.6e-29	1	type VI secretion system ATPase TssH
+WP_151096534.1	F3B38_RS21290	TssH	PF07724.22	AAA_2	609	777	1	164	166	182.6	27.0	1.7e-56	1	type VI secretion system ATPase TssH
+WP_151096534.1	F3B38_RS21290	TssH	PF10431.17	ClpB_D2-small	784	856	1	72	81	31.5	21.9	4.3e-10	1	type VI secretion system ATPase TssH
+WP_151096535.1	F3B38_RS21295	TssE	PF04965.21	GPW_gp25	30	128	2	93	96	72.1	27.2	7.8e-23	1	type VI secretion system baseplate subunit TssE
+WP_151096536.1	F3B38_RS21305	TssC	PF05943.19	VipB	73	373	3	302	302	432.7	27.0	1.9e-132	1	type VI secretion system contractile sheath large subunit
+WP_151096538.1	F3B38_RS21320	TssJ	PF12790.15	T6SS-SciN	60	178	2	119	120	106.8	27.0	1.8e-33	1	type VI secretion system lipoprotein TssJ
+WP_151096540.1	F3B38_RS21340		PF09867.16	T6S-TagF	11	128	1	118	135	84.5	27.0	1.8e-26	1	type VI secretion system-associated protein TagF
+WP_151096541.1	F3B38_RS21345	TssM	PF14331.13	IcmF-related_N	193	449	3	257	259	262.4	25.0	1.2e-80	1	type VI secretion system membrane subunit TssM
+WP_151096541.1	F3B38_RS21345	TssM	PF21070.4	IcmF_helical	1006	1092	1	87	106	32.7	24.1	1.9e-10	1	type VI secretion system membrane subunit TssM
+WP_151096541.1	F3B38_RS21345	TssM	PF06744.20	IcmF_C	1118	1224	1	105	106	73.8	26.7	3.5e-23	1	type VI secretion system membrane subunit TssM
+WP_151097046.1	F3B38_RS25685		PF00004.37	AAA	214	333	1	111	131	21.4	21.2	8.2e-07	1	nitric oxide reductase transcriptional regulator NorR
+WP_151097172.1	F3B38_RS26290		PF33176.1	VgrG2a_C	77	120	9	53	56	40.9	33.0	3.3e-13	1	hypothetical protein
+WP_151097573.1	F3B38_RS13700		PF10106.16	Needle_VgrG2_M	2	45	108	150	151	47.6	33.1	4.8e-15	1	DUF2345 domain-containing protein
+WP_151097910.1	F3B38_RS23045		PF10106.16	Needle_VgrG2_M	2	45	108	150	151	46.2	33.1	1.3e-14	1	DUF2345 domain-containing protein
+WP_191909612.1	F3B38_RS09960		PF11394.15	Tla3_N	55	220	1	163	165	193.3	28.7	7.6e-60	1	type VI lipase adapter Tla3 domain-containing protein
+WP_191909612.1	F3B38_RS09960		PF20995.6	Tla3_C	367	506	2	135	135	144.0	28.0	8.1e-45	1	type VI lipase adapter Tla3 domain-containing protein
+WP_191909712.1	F3B38_RS17930		PF14113.14	Tae4	38	154	1	119	119	45.0	27.0	3.4e-14	1	T6SS effector amidase Tae4 family protein
+WP_225317296.1	F3B38_RS13780	TssI	PF04717.20	Phage_base_V	484	537	25	75	75	31.5	23.8	5.2e-10	1	type VI secretion system Vgr family protein
+WP_225317296.1	F3B38_RS13780	TssI	PF13296.13	Needle_VgrG2_N	592	700	4	108	108	92.6	22.4	4.7e-29	1	type VI secretion system Vgr family protein
+WP_225317296.1	F3B38_RS13780	TssI	PF10106.16	Needle_VgrG2_M	741	901	2	151	151	143.2	33.1	1.6e-44	1	type VI secretion system Vgr family protein
+WP_225317399.1	F3B38_RS23030		PF09994.16	T6SS_Tle1-like_cat	281	406	163	285	285	57.6	27.0	3.7e-18	1	phospholipase effector Tle1 domain-containing protein
+WP_225317400.1	F3B38_RS23050	TssI	PF04717.20	Phage_base_V	457	520	12	75	75	59.9	23.8	7.4e-19	1	type VI secretion system Vgr family protein
+WP_307778598.1	F3B38_RS19370	TssK	PF05936.19	T6SS_VasE	29	453	1	429	429	387.6	23.4	2.1e-118	1	type VI secretion system baseplate subunit TssK
+WP_404811498.1	F3B38_RS19385	PAAR	PF05488.20	PAAR_motif	17	87	1	69	70	68.2	27.0	1.5e-21	1	PAAR domain-containing protein
+WP_442905276.1	F3B38_RS09965		PF24322.4	Tle3	1	333	1	322	322	344.6	27.0	2e-105	1	T6SS effector phospholipase Tle3 domain-containing protein
